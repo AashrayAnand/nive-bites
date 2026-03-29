@@ -4,7 +4,7 @@ date = 2026-03-06
 description = ""
 +++
 
-One thing you should know about Nive is she loves a soup no matter the time or place. For me, I love her soups too but im a little too fat to be satisfies from just liquid. This was such a perfect and hearty bowl on a rainy seattle day, with enough fillings to leave me full, but also an absolutely perfect broth by her as always.
+One thing you should know about Nive is she loves a soup no matter the time or place. For me, I love her soups too but im a little too fat to be satisfied from just liquid. This was such a perfect and hearty bowl on a rainy seattle day, with enough fillings to leave me full, but also an absolutely perfect broth by her as always.
 
 The soup on this one is fully eyeballed so the ingredients aren't exact, reader beware.
 
